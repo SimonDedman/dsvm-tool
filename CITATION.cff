@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "DSVM tool: dynamic state variable models for behavioural ecology"
+abstract: >-
+  Browser-based builder for dynamic state variable models (stochastic dynamic programming)
+  in behavioural ecology. Given an animal's physiological state and the time left in the
+  season, it solves for the behaviour that maximises expected fitness when foraging gain
+  trades against predation risk, then simulates, plots, and exports the results.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+  - family-names: Heithaus
+    given-names: Michael R.
+    orcid: "https://orcid.org/0000-0002-3219-1003"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/SimonDedman/dsvm-tool"
+url: "https://simondedman.github.io/dsvm-tool/"
+license: MIT
+keywords:
+  - behavioural ecology
+  - dynamic state variable models
+  - stochastic dynamic programming
+  - ecology
