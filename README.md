@@ -1,5 +1,7 @@
 # DSVM tool: dynamic state variable models for behavioural ecology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731736.svg)](https://doi.org/10.5281/zenodo.24731736)
+
 **Use it in your browser, nothing to install: <https://simondedman.github.io/dsvm-tool/>**
 
 A dynamic state variable model (DSVM; Mangel & Clark 1988, Clark & Mangel
